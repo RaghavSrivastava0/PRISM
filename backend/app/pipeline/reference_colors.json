@@ -1,0 +1,21 @@
+{
+  "_comment": "PLACEHOLDER — recalibrate before the real presentation using scripts/calibrate_reference_colors.py",
+  "reagent": "Marquis",
+  "profiles": {
+    "positive_opioid": {
+      "name": "Positive – Opioid (Purple)",
+      "lab": [31.36, 49.28, -35.30],
+      "approx_srgb": [120, 35, 130]
+    },
+    "positive_amphetamine": {
+      "name": "Positive – Amphetamine (Orange/Brown)",
+      "lab": [48.88, 39.04, 53.24],
+      "approx_srgb": [190, 85, 20]
+    },
+    "negative": {
+      "name": "Negative (Unreacted pale)",
+      "lab": [94.58, -2.45, 12.69],
+      "approx_srgb": [245, 240, 215]
+    }
+  }
+}

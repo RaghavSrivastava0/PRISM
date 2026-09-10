@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sample_opioid",
+    "name": "Demo Sample: Positive \u2013 Opioid",
+    "expected_classification": "positive_opioid",
+    "filename": "sample_positive_opioid.png",
+    "description": "Marquis reagent turning deep purple upon contact with opioid compounds."
+  },
+  {
+    "id": "sample_amphetamine",
+    "name": "Demo Sample: Positive \u2013 Amphetamine",
+    "expected_classification": "positive_amphetamine",
+    "filename": "sample_positive_amphetamine.png",
+    "description": "Marquis reagent turning orange/brown upon contact with amphetamine compounds."
+  },
+  {
+    "id": "sample_negative",
+    "name": "Demo Sample: Negative (Unreacted)",
+    "expected_classification": "negative",
+    "filename": "sample_negative.png",
+    "description": "Marquis reagent showing baseline unreacted pale yellow color (negative test)."
+  },
+  {
+    "id": "sample_inconclusive",
+    "name": "Demo Sample: Inconclusive Reaction",
+    "expected_classification": "inconclusive",
+    "filename": "sample_inconclusive.png",
+    "description": "Ambiguous reaction color falling between thresholds (5.0 <= \u0394E00 < 15.0)."
+  }
+]
