@@ -151,3 +151,4 @@ node frontend/verify_browser.cjs
 - **Bharatiya Sakshya Adhiniyam (BSA) 2023, §63(4)**: Requires disclosing cryptographic hash algorithms and maintaining evidence integrity — satisfied by PRISM's SHA-256 image hash and deterministic Ed25519 signature.
 - **ISO/IEC 27037**: Digital evidence handling principles (integrity, authenticity, reproducibility) — satisfied by automated hash-at-capture and public key verification.
 - **Marquis Reagent**: Single-reagent focus providing primary presumptive screening for alkaloids, phenethylamines, and opioids. Does not replace GC-MS laboratory confirmatory testing.
+- **Digital Forensic Chain of Custody**: Establishes a verifiable chain of custody through cryptographic image hashing, timestamped evidence records, and Ed25519 digital signatures, supporting evidence authenticity and integrity throughout the verification process.
